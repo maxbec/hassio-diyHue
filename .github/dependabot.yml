@@ -14,6 +14,9 @@ updates:
       prefix: "chore(deps)"
     cooldown:
       default-days: 7
+    # The pipeline fleet tool (maxbec/pipeline) owns these pins.
+    ignore:
+      - dependency-name: "maxbec/pipeline/*"
     groups:
       routine-updates:
         update-types:
