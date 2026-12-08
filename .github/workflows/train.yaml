@@ -1,6 +1,6 @@
 ---
 # The second caller every repository carries, as .github/workflows/train.yaml.
-# The renderer fills in 4e3b93b3b22c18921c684c2b4253b29861844bab and v5.8.1 — the same
+# The renderer fills in 7ab715aae1cc4944a8b1858936f09b67aff7862d and v5.9.0 — the same
 # commit and tag as the Pipeline caller — and removes the schedule block
 # between the two markers where a central sweep covers the repository.
 #
@@ -25,8 +25,8 @@ jobs:
   train:
     # The kill switch. A job-level condition, so a stopped train starts no runner.
     if: vars.TRAIN != 'off'
-    # v5.8.1
-    uses: maxbec/pipeline/.github/workflows/train.yaml@4e3b93b3b22c18921c684c2b4253b29861844bab
+    # v5.9.0
+    uses: maxbec/pipeline/.github/workflows/train.yaml@7ab715aae1cc4944a8b1858936f09b67aff7862d
     permissions:
       contents: read
     # By name: `secrets: inherit` drops organization secrets when the called
